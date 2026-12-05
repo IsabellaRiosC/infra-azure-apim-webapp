@@ -2,6 +2,7 @@
 # Load variables
 # ================================
 . "$PSScriptRoot/variables.ps1"
+$COSMOS_LOC = $LOC
 
 Write-Host "Deploying INFRA (AKS + APIM) — SAFE & IDEMPOTENT"
 
